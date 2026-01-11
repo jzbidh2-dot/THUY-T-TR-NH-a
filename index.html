@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Báo Cáo Bắc Trung Bộ </title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background: #0f172a; color: white; font-family: 'Inter', sans-serif; overflow: hidden; }
+        .slide-content { min-height: 100vh; display: none; padding: 3rem; animation: slideIn 0.5s ease-out; }
+        .active { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+        @keyframes slideIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+        
+        .content-card { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border-radius: 2rem; border: 1px solid rgba(255,255,255,0.1); width: 1000px; padding: 2.5rem; position: relative; }
+        
+        /* Logic nút bấm đẹp và dễ phân biệt */
+        .btn-prev { background: linear-gradient(135deg, #ef4444, #b91c1c); box-shadow: 0 4px 15px rgba(239, 68, 68, 0.4); }
+        .btn-next { background: linear-gradient(135deg, #3b82f6, #1d4ed8); box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4); }
+        .btn-nav { color: white; padding: 1rem 2.5rem; border-radius: 1rem; font-weight: 800; text-transform: uppercase; transition: all 0.3s; display: flex; align-items: center; gap: 0.5rem; }
+        .btn-nav:hover { transform: translateY(-5px) scale(1.05); filter: brightness(1.2); }
+        .btn-nav:active { transform: translateY(0); }
+
+        .list-item { background: rgba(255,255,255,0.03); padding: 1rem; border-radius: 1rem; border-left: 5px solid #3b82f6; margin-bottom: 0.8rem; }
+        .page-indicator { background: rgba(255,255,255,0.1); padding: 0.5rem 1.2rem; border-radius: 2rem; font-weight: bold; color: #60a5fa; }
+    </style>
+</head>
+<body>
+
+    <div class="slide-content active" id="s1">
+        <div class="content-card">
+            <h1 class="text-4xl font-black text-blue-400 mb-6 flex items-center"><i class="fas fa-exclamation-circle mr-4"></i> 1. KHÁI QUÁT THIÊN TAI</h1>
+            <p class="text-xl leading-relaxed text-gray-200">
+                Bắc Trung Bộ là khu vực thường xuyên chịu ảnh hưởng của nhiều loại thiên tai do vị trí địa lí giáp biển và địa hình phức tạp. Các thiên tai thường gặp gồm bão, mưa lớn gây lũ lụt, lũ quét, sạt lở đất ở vùng núi và hạn hán kéo dài. Những thiên tai này gây thiệt hại nghiêm trọng về người và tài sản, làm hư hỏng nhà cửa, ruộng đồng, đường giao thông và ảnh hưởng lớn đến đời sống cũng như sản xuất của người dân trong khu vực.
+            </p>
+        </div>
+    </div>
+
+    <div class="slide-content" id="s2">
+        <div class="content-card">
+            <h2 class="text-3xl font-black text-red-500 mb-6 uppercase">2. GIẢI PHÁP PHÒNG NGỪA, ỨNG PHÓ & KHẮC PHỤC</h2>
+            <div class="grid grid-cols-1 gap-4">
+                <div class="list-item">
+                    <span class="text-green-400 font-bold">PHÒNG NGỪA:</span> Trồng rừng đầu nguồn và rừng phòng hộ ven biển; xây hồ chứa nước, củng cố đê điều; nâng cao chất lượng dự báo.
+                </div>
+                <div class="list-item" style="border-left-color: #fbbf24;">
+                    <span class="text-yellow-400 font-bold">ỨNG PHÓ:</span> Thực hiện phương châm "4 tại chỗ" (Chỉ huy, lực lượng, phương tiện, hậu cần); chủ động sơ tán dân khỏi vùng nguy hiểm.
+                </div>
+                <div class="list-item" style="border-left-color: #60a5fa;">
+                    <span class="text-blue-400 font-bold">KHẮC PHỤC:</span> Hỗ trợ lương thực, vệ sinh môi trường tránh dịch bệnh; sửa chữa hạ tầng và hỗ trợ giống cây trồng, vật nuôi.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-content" id="s3">
+        <div class="content-card">
+            <h2 class="text-3xl font-black text-green-400 mb-6 uppercase">3. Ý NGHĨA CỦA VIỆC PHÒNG CHỐNG</h2>
+            <div class="grid grid-cols-2 gap-4 text-sm">
+                <div class="p-4 bg-white/5 rounded-xl">• Bảo vệ tính mạng người dân trước bão, lũ, sạt lở.</div>
+                <div class="p-4 bg-white/5 rounded-xl">• Giảm thiệt hại về tài sản và kinh tế, ổn định sản xuất.</div>
+                <div class="p-4 bg-white/5 rounded-xl">• Bảo vệ môi trường, hạn chế xói mòn và suy thoái tài nguyên.</div>
+                <div class="p-4 bg-white/5 rounded-xl">• Đảm bảo đời sống ổn định, phát triển kinh tế bền vững.</div>
+                <div class="p-4 bg-white/5 rounded-xl col-span-2">• Nâng cao nhận thức và sự phối hợp của cộng đồng.</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-content" id="s4">
+        <div class="content-card">
+            <h2 class="text-3xl font-black text-orange-500 mb-6 uppercase">II. ỨNG PHÓ BIẾN ĐỔI KHÍ HẬU</h2>
+            <div class="bg-orange-500/10 p-4 rounded-xl mb-4">
+                <p class="font-bold text-orange-400">Biểu hiện:</p>
+                <p class="text-sm">Gió Lào khô nóng; Lượng mưa lớn cuối năm gây lũ lụt; Phân hóa rõ rệt theo sườn núi Trường Sơn.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-4 text-sm">
+                <div class="p-4 border border-orange-500/30 rounded-lg">
+                    <p class="font-bold text-green-400">Nông - Lâm nghiệp:</p>
+                    <p>Đổi lịch thời vụ; dùng giống chịu mặn/hạn; trồng rừng phòng hộ.</p>
+                </div>
+                <div class="p-4 border border-orange-500/30 rounded-lg">
+                    <p class="font-bold text-blue-400">Hạ tầng & Dự báo:</p>
+                    <p>Xây đê biển, nhà an toàn tránh lũ; nâng cao năng lực dự báo cộng đồng.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide-content" id="s5">
+        <div class="content-card text-center">
+            <i class="fas fa-graduation-cap text-8xl text-blue-400 mb-8 animate-bounce"></i>
+            <h2 class="text-5xl font-black uppercase mb-4">CẢM ƠN THẦY CÔ VÀ CÁC BẠN!</h2>
+            <p class="text-xl text-gray-400 italic">"Vì một miền Trung kiên cường và an toàn"</p>
+            <p class="mt-10 font-bold text-blue-400 underline uppercase tracking-widest"> </p>
+        </div>
+    </div>
+
+    <div class="fixed bottom-10 left-0 right-0 flex justify-center items-center gap-10">
+        <button onclick="move(-1)" class="btn-nav btn-prev">
+            <i class="fas fa-chevron-left"></i> TRƯỚC
+        </button>
+        
+        <div class="page-indicator">
+            TRANG <span id="pageNum">1</span> / 5
+        </div>
+
+        <button onclick="move(1)" class="btn-nav btn-next">
+            SAU <i class="fas fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <script>
+        let cur = 1;
+        const total = 5;
+        function move(n) {
+            document.getElementById('s'+cur).classList.remove('active');
+            cur += n;
+            if(cur < 1) cur = total;
+            if(cur > total) cur = 1;
+            document.getElementById('s'+cur).classList.add('active');
+            document.getElementById('pageNum').innerText = cur;
+        }
+        // Cho phép dùng phím mũi tên
+        document.addEventListener('keydown', (e) => {
+            if(e.key === 'ArrowRight') move(1);
+            if(e.key === 'ArrowLeft') move(-1);
+        });
+    </script>
+</body>
+</html>
